@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [slim, main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Syntax check server JS
+        run: |
+          for f in app/server/*.js app/server/*/*.js; do
+            node --check "$f"
+          done
+      - name: Run smoke & boundary regressions
+        run: |
+          bash test/smoke.sh
+          bash test/access-policy-regression.sh
+          bash test/backup-boundary.sh

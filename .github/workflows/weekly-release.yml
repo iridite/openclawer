@@ -1,9 +1,7 @@
-name: Weekly Release
+name: Manual FPK Release
 
 on:
-  schedule:
-    - cron: '0 0 * * 2'  # 每周二 UTC 00:00 (北京时间 08:00)
-  workflow_dispatch:  # 允许手动触发
+  workflow_dispatch:  # 仅手动触发，避免定时任务重复失败
 
 jobs:
   release:

@@ -3,7 +3,9 @@
 # Shared helpers for non-interactive integration tests.
 
 find_free_port() {
-  python - <<'PY'
+  local py_bin="python3"
+  command -v python3 >/dev/null 2>&1 || py_bin="python"
+  "$py_bin" - <<'PY'
 import socket
 s = socket.socket()
 s.bind(("", 0))

@@ -1,2 +1,3 @@
 *.fpk
 .alma-snapshots
+.DS_Store

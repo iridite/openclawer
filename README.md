@@ -512,9 +512,8 @@ git config --system --get-regexp '^url\\..*\\.insteadof$'
 
 ## 📊 项目信息
 
-- **Manifest 版本**: `1.2.1`
-- **Release 标签**: `v1.2.1`
-- **最后更新**: `2026-03-17`
+- **Manifest 版本**: `1.2.3`
+- **Release 标签**: `v1.2.3`
 - **维护者**: [@iridite](https://github.com/iridite)
 
 ---
