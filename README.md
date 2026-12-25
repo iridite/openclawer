@@ -4,6 +4,7 @@
 
 **一键部署 OpenClaw Gateway 到飞牛 NAS**
 
+[![CI](https://github.com/iridite/openclawer/actions/workflows/ci.yml/badge.svg)](https://github.com/iridite/openclawer/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/iridite/openclawer?style=flat-square)](https://github.com/iridite/openclawer/releases)
 [![License](https://img.shields.io/github/license/iridite/openclawer?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/iridite/openclawer?style=flat-square)](https://github.com/iridite/openclawer/stargazers)
